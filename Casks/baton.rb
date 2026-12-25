@@ -1,6 +1,6 @@
 cask "baton" do
-  version "0.3.0"
-  sha256 "2ba89735bdd7bcf84e4eac4c4ca6afd7302bb15b4a39b97ac0dbe479eb08082e"
+  version "0.4.0"
+  sha256 "91c1e7675d67370ba96afbad43e6adc5cf61aa52ee4b97a4db47810a042bef9e"
 
   url "https://github.com/DogukanK/baton/releases/download/v#{version}/baton-#{version}.dmg"
   name "baton"
