@@ -10,21 +10,21 @@ class Baitwire < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/DogukanK/baitwire/releases/download/v0.3.0/baitwire_v0.3.0_darwin_arm64", using: :nounzip
-      sha256 "f5dfaa84035f4ee3f43bef6fd15325367152d737b15e5dad73d1749d99494bbe"
+      url "https://github.com/DogukanK/baitwire/releases/download/v0.4.0/baitwire_v0.4.0_darwin_arm64", using: :nounzip
+      sha256 "a3e13f815ee4cb3f40215bb0441cc034977ec9928d3e64a75c9cd167f6aa88be"
     else
-      url "https://github.com/DogukanK/baitwire/releases/download/v0.3.0/baitwire_v0.3.0_darwin_amd64", using: :nounzip
-      sha256 "76b2ae8b0e20afb0419db525b12626a9963fe2db3fab88fcfabc4323c8a3c4d3"
+      url "https://github.com/DogukanK/baitwire/releases/download/v0.4.0/baitwire_v0.4.0_darwin_amd64", using: :nounzip
+      sha256 "045c47f164b70ca24249a5ed7a508c86077aee32e13cda243215d57a83abb5b5"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/DogukanK/baitwire/releases/download/v0.3.0/baitwire_v0.3.0_linux_arm64", using: :nounzip
-      sha256 "2f04fe3cf2f1dad709564ebde643188d3f1d975178699483be09a09315e53b14"
+      url "https://github.com/DogukanK/baitwire/releases/download/v0.4.0/baitwire_v0.4.0_linux_arm64", using: :nounzip
+      sha256 "a05232ab08facd0ee8a5e64520165395ddf294de1d140553001415b7964739b1"
     else
-      url "https://github.com/DogukanK/baitwire/releases/download/v0.3.0/baitwire_v0.3.0_linux_amd64", using: :nounzip
-      sha256 "295348c33a54f8384478e38eeb20adbdcccf2c2dff7624613ad45edf42191171"
+      url "https://github.com/DogukanK/baitwire/releases/download/v0.4.0/baitwire_v0.4.0_linux_amd64", using: :nounzip
+      sha256 "6702afa5c6627c2ce7bb0d33ad25fd7563d4b629d57edc191db47203d70b7eb3"
     end
   end
 
